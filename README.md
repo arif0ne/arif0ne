@@ -4,7 +4,7 @@
 <div align="center">
 
 <img
-  src="https://raw.githubusercontent.com/arif0ne/arif0ne/main/assets/github-banner.svg"
+  src="./email-banner-v2.png"
   width="100%"
   alt="Ariful Islam Arif - Full Stack Developer"
 />
