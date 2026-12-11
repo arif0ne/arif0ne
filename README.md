@@ -3,7 +3,11 @@
 
 <div align="center">
 
-<img src="assets/github-banner.svg" width="100%" alt="Ariful Islam Arif - Full Stack Developer" />
+<img
+  src="https://raw.githubusercontent.com/arif0ne/arif0ne/main/assets/github-banner.svg"
+  width="100%"
+  alt="Ariful Islam Arif - Full Stack Developer"
+/>
 
 # Ariful Islam Arif
 
